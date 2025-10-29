@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== REMIXICONS ===============-->
+      <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+
+          <!-- swiper js cdn link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+
+      <title>Responsive dropdown menu - Bedimcode</title>
+   </head>
+   <body>
+      <!--=============== HEADER ===============-->
+      <header class="header">
+         <nav class="nav container">
+            <div class="nav__data">
+               <a href="#" class="nav__logo">
+                  <img src="assets/img/logo.png" class="imagen" alt=""> 
+               </a>
+               
+               <div class="nav__toggle" id="nav-toggle">
+                  <i class="ri-menu-line nav__burger"></i>
+                  <i class="ri-close-line nav__close"></i>
+               </div>
+            </div>
+
+            <!--=============== NAV MENU ===============-->
+            <div class="nav__menu" id="nav-menu">
+               <ul class="nav__list">
+                  <li><a href="#" class="nav__link">Inicio</a></li>
+
+                  <!-- <li><a href="#" class="nav__link">Company</a></li> -->
+
+                  <!--=============== DROPDOWN 1 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Institucion <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-pie-chart-line"></i> Prueba
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-arrow-up-down-line"></i> Prueba
+                           </a>
+                        </li>
+
+                        <!--=============== DROPDOWN SUBMENU ===============-->
+                        <!-- <li class="dropdown__subitem">
+                           <div class="dropdown__link">
+                              <i class="ri-bar-chart-line"></i> Reports <i class="ri-add-line dropdown__add"></i>
+                           </div>
+
+                           <ul class="dropdown__submenu">
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-file-list-line"></i> Documents
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-cash-line"></i> Payments
+                                 </a>
+                              </li>
+      
+                              <li>
+                                 <a href="#" class="dropdown__sublink">
+                                    <i class="ri-refund-2-line"></i> Refunds
+                                 </a>
+                              </li>
+                           </ul>
+                        </li> -->
+                     </ul>
+                  </li>
+                  
+                  <!-- <li><a href="#" class="nav__link">Products</a></li> -->
+
+                  <!--=============== DROPDOWN 2 ===============-->
+                  <li class="dropdown__item">
+                     <div class="nav__link">
+                        Niveles <i class="ri-arrow-down-s-line dropdown__arrow"></i>
+                     </div>
+
+                     <ul class="dropdown__menu">
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-user-line"></i> pruena
+                           </a>                          
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-lock-line"></i> prueba
+                           </a>
+                        </li>
+
+                        <li>
+                           <a href="#" class="dropdown__link">
+                              <i class="ri-message-3-line"></i> prueba
+                           </a>
+                        </li>
+                     </ul>
+                  </li>
+
+                  <!-- <li><a href="#" class="nav__link">Contact</a></li> -->
+               </ul>
+            </div>
+         </nav>
+
+         <!-- section slider -->
+
+          <section class="home" id="home">
+
+        <div class="swiper home-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide" style="background: url(assets/img/1.jpg) no-repeat;">
+                    <div class="contenido">
+                        <h1>VISION </h1>
+                            <h3>ser reconocido por la comunidad educativa como el mejor colegio de Canindeyú y estar entre los diez mejores del Paraguay</h3>
+                        <a href="#" class="btn"> visita </a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide" style="background: url(assets/img/2.jpg) no-repeat;">
+                    <div class="contenido">
+                        <h1>MISION </h1>
+                        <h3>Formar jóvenes criticos, racionales e independientes que puedan comprender la sociedad y el mundo en que vivimos</h3>
+                        <a href="#" class="btn"> visita </a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide" style="background: url(assets/img/3.jpg) no-repeat;">
+                    <div class="contenido">
+                        <h3>es donde los sueños se hacen realidad</h3>
+                        <a href="#" class="btn"> visita </a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide" style="background: url(assets/img/4.jpg) no-repeat;">
+                    <div class="contenido">
+                        <h3>es donde los sueños se hacen realidad</h3>
+                        <a href="#" class="btn"> visita </a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide" style="background: url(assets/img/5.jpg) no-repeat;">
+                    <div class="contenido">
+                        <h3>es donde los sueños se hacen realidad</h3>
+                        <a href="#" class="btn"> visita </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+
+    </section>
+
+         <!-- section nosotros -->
+         <section class="nosotros">
+          
+  
+         </section>
+      </header>
+
+      <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <script src="assets/js/slider.js"></script>
+   </body>
+</html>
